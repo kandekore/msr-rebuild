@@ -5,7 +5,7 @@ const LOGO = '/images/logo.png';
 export default function Footer({ settings }) {
   const s = settings || {};
   const phone = s.business?.phone || '07375759846';
-  const altPhone = s.business?.altPhone || '07881502266';
+  const altPhone = s.business?.altPhone || '';
   const email = s.business?.email || 'info@midlandsmartrepairs.co.uk';
   const serviceArea = s.business?.serviceArea || 'Birmingham, Wolverhampton & the West Midlands';
   const instagram = s.social?.instagram || 'https://www.instagram.com/midlandsmart_repairs';
@@ -155,8 +155,8 @@ export default function Footer({ settings }) {
             <div className="footer-contact-item">
               <span>📞</span>
               <span>
-                <a href={`tel:${phone}`}>{phone}</a><br />
-                <a href={`tel:${altPhone}`}>{altPhone}</a>
+                <a href={`tel:${phone}`}>{phone}</a>
+                {altPhone && <><br /><a href={`tel:${altPhone}`}>{altPhone}</a></>}
               </span>
             </div>
             <div className="footer-contact-item">

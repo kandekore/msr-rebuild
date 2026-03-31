@@ -1,5 +1,11 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import { useEffect, useState } from 'react';
+
+function ScrollRestoration() {
+  const { pathname } = useLocation();
+  useEffect(() => { window.scrollTo(0, 0); }, [pathname]);
+  return null;
+}
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import WhatsAppButton from './components/WhatsAppButton';
@@ -40,6 +46,7 @@ export default function App() {
 
   return (
     <BrowserRouter>
+      <ScrollRestoration />
       <Routes>
         <Route path="/admin/login" element={<AdminLogin />} />
         <Route

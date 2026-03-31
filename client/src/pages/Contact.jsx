@@ -3,7 +3,7 @@ import { useState } from 'react';
 export default function Contact({ settings }) {
   const s = settings || {};
   const phone = s.business?.phone || '07375759846';
-  const altPhone = s.business?.altPhone || '07881502266';
+  const altPhone = s.business?.altPhone || '';
   const email = s.business?.email || 'info@midlandsmartrepairs.co.uk';
   const serviceArea = s.business?.serviceArea || 'Birmingham, Wolverhampton & the West Midlands';
   const waNumber = s.whatsapp?.number || '447375759846';
@@ -219,8 +219,8 @@ export default function Contact({ settings }) {
                 <div>
                   <h4>Phone</h4>
                   <p>
-                    <a href={`tel:${phone}`}>{phone}</a><br />
-                    <a href={`tel:${altPhone}`}>{altPhone}</a>
+                    <a href={`tel:${phone}`}>{phone}</a>
+                    {altPhone && <><br /><a href={`tel:${altPhone}`}>{altPhone}</a></>}
                   </p>
                 </div>
               </div>
