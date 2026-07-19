@@ -1,17 +1,17 @@
 {
   "whatsapp": {
     "enabled": true,
-    "number": "447881502266",
+    "number": "+447881502266",
     "prefilledMessage": "Hi, I'd like to get a quote for a repair. Can you help?",
-    "outOfHoursMessage": "Hi! We're currently closed but leave us a message and we'll get back to you as soon as possible.",
-    "tooltipText": "Get a free quote on WhatsApp",
+    "outOfHoursMessage": "Hi! We're currently closed, feel free to send some images of the damaged panel with your name, area also vehicle make & model and we'll get back to you as soon as possible.",
+    "tooltipText": "Forward some photos & get a free quote on WhatsApp.",
     "position": "bottom-right",
     "showOutsideHours": true
   },
   "business": {
     "name": "Midland Smart Repairs",
-    "phone": "07375759846",
-    "altPhone": "07881502266",
+    "phone": "07881502266",
+    "altPhone": "",
     "email": "info@midlandsmartrepairs.co.uk",
     "serviceArea": "Birmingham, Wolverhampton & the West Midlands"
   },

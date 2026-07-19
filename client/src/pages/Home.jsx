@@ -369,10 +369,7 @@ export default function Home({ settings }) {
               </div>
             </div>
             <div className="about-img-wrapper">
-              <div style={{ textAlign: 'center', color: 'rgba(255,255,255,0.4)', padding: 32 }}>
-                <svg width="64" height="64" viewBox="0 0 24 24" fill="currentColor" style={{ marginBottom: 16, opacity: 0.3 }}><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
-                <p style={{ fontSize: '0.85rem' }}>Add your workshop / van image here</p>
-              </div>
+              <img src={HERO_BG} alt="MSR mobile workshop" style={{ width: '100%', height: '100%', objectFit: 'cover', borderRadius: 'var(--radius-lg)' }} />
             </div>
           </div>
         </div>

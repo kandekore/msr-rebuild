@@ -23,11 +23,20 @@ router.get('/', (req, res) => {
   }
 });
 
+const ALLOWED_KEYS = ['whatsapp', 'business', 'social', 'hours'];
+
 // Protected — admin only
 router.put('/', authenticate, (req, res) => {
   try {
     const current = readSettings();
-    const updated = { ...current, ...req.body };
+    const patch = {};
+    for (const key of ALLOWED_KEYS) {
+      if (req.body[key] !== undefined) patch[key] = req.body[key];
+    }
+    if (Object.keys(patch).length === 0) {
+      return res.status(400).json({ error: 'No valid settings keys provided.' });
+    }
+    const updated = { ...current, ...patch };
     writeSettings(updated);
     res.json(updated);
   } catch {
