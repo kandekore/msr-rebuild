@@ -31,6 +31,6 @@ if (process.env.NODE_ENV === 'production') {
   });
 }
 
-app.listen(PORT, () => {
+app.listen(PORT, process.env.BIND_HOST || '127.0.0.1', () => {
   console.log(`MSR server running on port ${PORT}`);
 });
